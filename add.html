@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Customer</title>
+    <style>
+        /* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* Form Container */
+div {
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Table */
+table {
+    width: 100%;
+    border-spacing: 10px;
+}
+
+/* Form Rows */
+tr {
+    height: 50px;
+}
+
+/* Form Labels */
+label {
+    font-size: 16px;
+    color: #333;
+    font-weight: bold;
+    display: inline-block;
+    width: 120px;
+}
+
+/* Form Inputs */
+input[type="text"], input[type="email"], textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
+    border-color: #4CAF50;
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+    min-height: 100px;
+    line-height: 1.5;
+}
+
+/* Submit Button */
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    div {
+        padding: 15px;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    label {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+
+    input[type="text"], input[type="email"], textarea {
+        width: 100%;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+<header>
+<h2>Customer relationship Management</h2></header>
+<div>
+    <h2>Add New Customew</h2>
+<form action="add_process.php" method="post">
+    <table>
+    <tr>
+    <td><label>Name:</label></td>
+    <td><input type="text" name="name" required></td>
+    </tr>
+    <tr>
+    <td><label>Email:</label></td>
+    <td><input type="email" name="email"></td>
+    </tr>
+    <tr>
+    <td><label>Phone:</label></td>
+    <td><input type="text" name="phone"></td>
+    </tr>
+    <tr>
+    
+    <td><label>Address:</label></td>
+    <td><textarea name="address"></textarea></td>
+    </tr>
+    <tr>
+    <td><label>Notes:</label></td>
+    <td><textarea name="notes"></textarea><td>
+    </tr>
+    <tr colspan="2">
+    <td><button type="submit">Add Customer</button></td>
+    </tr>
+    </table>
+</form>
+</div>
+</body>
+</html>
