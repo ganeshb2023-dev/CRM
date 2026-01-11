@@ -16,9 +16,9 @@ Team-based PHP CRUD application.
 - CSS
 
 ## Team Members
-- Team Lead: Your Name
-- Member 1
-- Member 2
+- Team Lead: Ganesh B
+- Hemanth S
+- Harish S
 
 ## How to Run
 1. Copy project to htdocs
